@@ -1,0 +1,60 @@
+    body {
+        background-color: #f7f7f7;
+        color: #000;
+        font-family: 'Arial', sans-serif;
+      }
+      header {
+        background-color: #1f1f1f;
+        border-bottom: 3px solid #00ff7b;
+      }
+      .navbar-brand {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #00ff7b !important;
+      }
+      .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+      }
+      .hero {
+        text-align: center;
+        padding: 5rem 0;
+        background: linear-gradient(135deg, #424242, #02773a);
+        color: #00ff7b;
+        border-bottom: 3px solid #1f1f1f;
+      }
+      .class-card img {
+        height: 100%;
+        object-fit: cover;
+        border-bottom: 3px solid #00ff7b;
+      }
+      .class-card {
+        border: 2px solid #1f1f1f;
+        background-color: #00ff7b;
+      }
+      .carousel-inner img {
+        height: 100%;
+        object-fit: cover;
+      }
+      .carousel-thumbnails img {
+        width: 60px;
+        height: 40px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+      }
+      .carousel-thumbnails img.active {
+        border-color: #00ff7b;
+      }
+      footer {
+        background-color: #1f1f1f;
+        color: #fff;
+        padding: 1.5rem 0;
+        text-align: center;
+        border-top: 3px solid #00ff7b;
+      }
+
+      .dropdown:hover .dropdown-menu {
+        display: block;
+        background-color: #00ff7b
+      }
